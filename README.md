@@ -19,7 +19,7 @@ Struktur halamannya terbagi menjadi lima bagian utama:
 - Toko (toko.html): Katalog merchandise penggemar (jersey, jaket, celana, kalung, kaset) dengan fitur pencarian, filter kategori, pengurutan harga, serta keranjang belanja.
 - Member (member.html): Profil 5 founder/ketua fanclub serta sistem registrasi, login, dan kartu member digital.
 
-# Alasan memikih tema 
+# Alasan memilih tema 
 Tema fanclub artis dipilih karena meningkatnya budaya komunitas penggemar musik independen/alternatif Indonesia. Musik dan estetik visual Hindia memiliki identitas yang kuat dan dekat dengan audiens anak muda sehingga memudahkan perancangan antarmuka yang ekspresif, naratif, sekaligus fungsional dalam satu pengalaman web yang utuh.
 
 # Masalah yang ingin diselesaikan
