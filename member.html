@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Member | Hindia Fanclub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">HINDIA<small>fanclub</small></a>
+  <nav>
+    <a href="index.html">Beranda</a><a href="diskografi.html">Diskografi</a><a href="galeri.html">Galeri</a>
+    <a href="toko.html">Toko <b id="cn">0</b></a><a href="member.html">Member</a>
+  </nav>
+  <button id="tema" title="Ganti siang / malam"><img src="assets/img/baskara.jpg" alt="Ganti tema" onerror="this.replaceWith('◐')"></button>
+</header>
+<section class="rev in">
+  <h2>Founder</h2>
+  <div class="ketua">
+    <figure class="fr ph" data-i="H" style="--r:-3deg"><img src="assets/img/ketua-1.jpg" alt="Foto Hafy" onerror="this.remove()"><figcaption><b>Hafy</b><br>Ketua Fanclub</figcaption></figure>
+    <figure class="fr ph" data-i="N" style="--r:2deg"><img src="assets/img/ketua-2.jpg" alt="Foto Nadif" onerror="this.remove()"><figcaption><b>Nadif</b><br>Ketua Fanclub</figcaption></figure>
+    <figure class="fr ph" data-i="G" style="--r:-1.5deg"><img src="assets/img/ketua-3.jpg" alt="Foto Ghiffary" onerror="this.remove()"><figcaption><b>Ghiffary</b><br>Ketua Fanclub</figcaption></figure>
+    <figure class="fr ph" data-i="G" style="--r:3deg"><img src="assets/img/ketua-4.jpg" alt="Foto Gisel" onerror="this.remove()"><figcaption><b>Gisel</b><br>Ketua Fanclub</figcaption></figure>
+    <figure class="fr ph" data-i="D" style="--r:-2deg"><img src="assets/img/ketua-5.jpg" alt="Foto Dara" onerror="this.remove()"><figcaption><b>Dara</b><br>Ketua Fanclub</figcaption></figure>
+  </div>
+</section>
+<section>
+  <h2>Member</h2>
+  <div id="auth">
+    <div class="tabs"><button class="on" data-t="fd">Daftar</button><button data-t="fm">Masuk</button></div>
+    <form id="fd" novalidate>
+      <label for="nm">Nama panggilan</label><input id="nm" placeholder="Nama kamu">
+      <label for="em">Email</label><input type="email" id="em" placeholder="nama@email.com">
+      <label for="pw">Password</label><input type="password" id="pw" placeholder="min. 6 karakter">
+      <label><input type="checkbox" id="sj">Saya menyejutui syarat dan ketentuan.</label><br><br>
+      <ul class="err" id="e1"></ul>
+      <button type="submit">Daftar</button>
+    </form>
+    <form id="fm" hidden>
+      <label for="em2">Email</label><input type="email" id="em2" placeholder="nama@email.com">
+      <label for="pw2">Password</label><input type="password" id="pw2">
+      <ul class="err" id="e2"></ul>
+      <button type="submit">Masuk</button>
+    </form>
+  </div>
+  <div id="kartu" hidden>
+    <div class="mc"><p>HINDIA FANCLUB</p><h3 id="kn"></h3><p id="kno"></p><p id="kt"></p></div>
+    <br><button id="keluar">Keluar</button>
+  </div>
+</section>
+<footer>Fanclub resmi · proyek UAS Teknologi Informasi, Produksi Media UI Vokasi · 2026</footer>
+<script src="app.js"></script>
+</body>
+</html>
